@@ -24,8 +24,6 @@ I'm a second-year Data Science and Big Data Technology student at Taiyuan Univer
 </div>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/G1en-114/G1en-114/output/github-snake-dark.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/G1en-114/G1en-114/output/github-snake.svg" />
-  </picture>
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/G1en-114/G1en-114/output/github-snake-dark.svg#gh-dark-mode-only" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/G1en-114/G1en-114/output/github-snake.svg#gh-light-mode-only" />
 </div>
